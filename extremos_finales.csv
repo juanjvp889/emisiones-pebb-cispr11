@@ -1,0 +1,26 @@
+dominio,modo,metodo,puerto,antena,pol,giro,altura,linea,elegible,fecha,detector,f_Hz,nivel,limite,exceso,ruta,PK_mismo_punto,final_menos_PK,n,sobre,condicion
+Conducidas,Elevador,PWM,15 V,,,-1,-1,L1,True,17.Nov 26,AV,2790000,67.5700000,60,7.5700000,Juan Jose Tesis/Conducidas/Elevador L1 cod base.15V.DAT,78.1878740,-10.6178740,196,39,Campaña de comparación
+Conducidas,Elevador,PWM,15 V,,,-1,-1,N,True,17.Nov 26,QP,2690000,77.8300000,73,4.8300000,Juan Jose Tesis/Conducidas/Elevador N cod BASE.15V.DAT,78.7870180,-0.9570180,196,20,Campaña de comparación
+Conducidas,Elevador,RCFMFD,15 V,,,-1,-1,L1,True,17.Nov 26,AV,2002000,64.4500000,60,4.4500000,Juan Jose Tesis/Conducidas/Elevador L1 cod1.15V.DAT,71.5988770,-7.1488770,199,35,Campaña de comparación
+Conducidas,Elevador,RCFMFD,15 V,,,-1,-1,N,True,17.Nov 26,QP,2654000,76.5500000,73,3.5500000,Juan Jose Tesis/Conducidas/Elevador N cod1.15V.DAT,79.8601840,-3.3101840,199,20,Campaña de comparación
+Conducidas,Elevador,PWM,25 V,,,-1,-1,L1,True,13.Nov 26,AV,4930000,60.9600000,60,0.9600000,Juan Jose Tesis/Conducidas/Elevador L1 cod base.DAT,72.8804240,-11.9204240,170,5,Campaña de comparación
+Conducidas,Elevador,PWM,25 V,,,-1,-1,L1,True,13.Nov 26,QP,4990000,71.8400000,73,-1.1600000,Juan Jose Tesis/Conducidas/Elevador L1 cod base.DAT,73.8346250,-1.9946250,80,0,Campaña de comparación
+Conducidas,Elevador,RCFMFD,25 V,,,-1,-1,L1,True,17.Nov 26,AV,4990000,59.3300000,60,-0.6700000,Juan Jose Tesis/Conducidas/Elevador L1 cod1.DAT,72.7184450,-13.3884450,148,0,Campaña de comparación
+Conducidas,Elevador,RCFMFD,25 V,,,-1,-1,L1,True,17.Nov 26,QP,4990000,70.5900000,73,-2.4100000,Juan Jose Tesis/Conducidas/Elevador L1 cod1.DAT,72.7184450,-2.1284450,80,0,Campaña de comparación
+Conducidas,Reductor,PWM,15 V,,,-1,-1,L1,True,18.Nov 26,AV,1942000,56.8500000,60,-3.1500000,Juan Jose Tesis/Conducidas/Reductor L1 cod base.15V.DAT,66.1329880,-9.2829880,200,0,Campaña de comparación
+Conducidas,Reductor,PWM,15 V,,,-1,-1,L1,True,18.Nov 26,QP,2650000,66.0000000,73,-7.0000000,Juan Jose Tesis/Conducidas/Reductor L1 cod base.15V.DAT,68.0423970,-2.0423970,163,0,Campaña de comparación
+Conducidas,Reductor,RCFMFD,15 V,,,-1,-1,L1,True,18.Nov 26,AV,1982000,56.8300000,60,-3.1700000,Juan Jose Tesis/Conducidas/Reductor L1 cod1.15V.DAT,65.4529720,-8.6229720,197,0,Campaña de comparación
+Conducidas,Reductor,RCFMFD,15 V,,,-1,-1,N,True,18.Nov 26,QP,2778000,66.6200000,73,-6.3800000,Juan Jose Tesis/Conducidas/Reductor N cod1.15V.DAT,69.4469910,-2.8269910,159,0,Campaña de comparación
+Conducidas,Reductor,PWM,25 V,,,-1,-1,L1,True,13.Nov 26,AV,5486000,47.0500000,60,-12.9500000,Juan Jose Tesis/Conducidas/Reductor  L1 cod base.DAT,58.6638490,-11.6138490,122,0,Campaña de comparación
+Conducidas,Reductor,PWM,25 V,,,-1,-1,N,True,13.Nov 26,QP,5478000,56.9500000,73,-16.0500000,Juan Jose Tesis/Conducidas/Reductor  N cod base.DAT,58.9538990,-2.0038990,21,0,Campaña de comparación
+Conducidas,Reductor,RCFMFD,25 V,,,-1,-1,N,True,13.Nov 26,AV,5478000,45.4200000,60,-14.5800000,Juan Jose Tesis/Conducidas/Reductor  N cod1.DAT,59.3108440,-13.8908440,97,0,Campaña de comparación
+Conducidas,Reductor,RCFMFD,25 V,,,-1,-1,N,True,13.Nov 26,QP,5394000,56.8300000,73,-16.1700000,Juan Jose Tesis/Conducidas/Reductor  N cod1.DAT,59.2019420,-2.3719420,20,0,Campaña de comparación
+Radiadas,Elevador,PWM,,Bicónica,V,180,3,,True,07.Oct 26,QP,36880000,51.5800000,50,1.5800000,Juan Jose Tesis/Elevador/BICONICA/VERTICAL COD BASE/180 GRADOS  VERTICAL 3.DAT,52.6708530,-1.0908530,1074,35,Campaña de comparación
+Radiadas,Elevador,RCFMFD,,Bicónica,V,270,3,,True,07.Oct 26,QP,36000000,54.5400000,50,4.5400000,Juan Jose Tesis/Elevador/BICONICA/VERTICAL COD 1/270 GRADOS  VERTICAL 3.DAT,55.2564960,-0.7164960,1108,113,Campaña de comparación
+Radiadas,Elevador,RLL,,Bicónica,V,270,4,,True,07.Oct 26,QP,36760000,53.3100000,50,3.3100000,Juan Jose Tesis/Elevador/BICONICA/VERTICAL COD 2/270 GRADOS  VERTICAL 4 .DAT,54.8321420,-1.5221420,983,44,Campaña de comparación
+Radiadas,Elevador,PWM,,Log,V,0,1,,True,08.Oct 26,QP,714480000,61.5800000,57,4.5800000,Juan Jose Tesis/Elevador/LOG/VERTICAL COD BASE/0 GRADOS  VERTICAL 1.DAT,66.0769730,-4.4969730,60,4,Campaña de comparación
+Radiadas,Elevador,RCFMFD,,Log,V,90,2,,True,08.Oct 26,QP,712120000,89.6500000,57,32.6500000,Juan Jose Tesis/Elevador/LOG/VERTICAL COD 1/90 GRADOS  VERTICAL 2.DAT,48.0578770,41.5921230,44,3,Campaña de comparación
+Radiadas,Elevador,RLL,,Log,V,270,4,,True,08.Oct 26,QP,711880000,63.6100000,57,6.6100000,Juan Jose Tesis/Elevador/LOG/VERTICAL COD 2/270 GRADOS  VERTICAL 4.DAT,54.4652820,9.1447180,36,1,Campaña de comparación
+Radiadas,Reductor,PWM,,Log,H,180,2,,True,13.Oct 26,QP,704080000,75.3100000,57,18.3100000,Juan Jose Tesis/REDUCTOR/LOG/HORIZONTAL COD BASE/180 GRADOS  HORIZONTAL 2 .DAT,48.7813680,26.5286320,92,8,Campaña de comparación
+Radiadas,Reductor,RCFMFD,,Log,V,270,1,,True,15.Oct 26,QP,712320000,59.5000000,57,2.5000000,Juan Jose Tesis/REDUCTOR/LOG/VERTICAL COD 1/270 GRADOS  VERTICAL 1   .DAT,58.1083450,1.3916550,87,1,Campaña de comparación
+Radiadas,Reductor,RLL,,Log,H,0,4,,True,13.Oct 26,QP,704640000,78.1400000,57,21.1400000,Juan Jose Tesis/REDUCTOR/LOG/HORIZONTAL COD 2/0 GRADOS  HORIZONTAL 4 .DAT,64.2465970,13.8934030,78,6,Campaña de comparación

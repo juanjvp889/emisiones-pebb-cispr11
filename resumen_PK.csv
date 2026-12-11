@@ -1,0 +1,19 @@
+dominio,modo,puerto,antena,metodo,conjunto,unidades,pares,mediana_dB,porcentaje,P95_delta_dB,mediana_dif_P95_niveles_dB,mediana_delta_max_banda_dB,condicion
+Conducidas,Elevador,25 V,,RCFMFD,por par,2,14928,-1.3277095,-14.1748591,5.0770223,0.3520869,-2.0038450,Campaña de comparación
+Conducidas,Elevador,25 V,,RLL,por par,2,14928,-20.7041910,-90.7787361,-13.9753644,-20.5387960,-21.2245695,Registro diagnóstico con limitación de corriente
+Conducidas,Elevador,15 V,,RCFMFD,por par,2,14928,1.4331320,17.9387716,5.4364447,1.9380512,0.5526695,Campaña de comparación
+Conducidas,Elevador,15 V,,RLL,por par,2,14928,-11.1066375,-72.1600709,-5.8334450,-10.0090481,-12.4877705,Registro diagnóstico con limitación de corriente
+Conducidas,Reductor,25 V,,RCFMFD,por par,2,14928,0.5988425,7.1376522,4.5744898,0.5308289,-0.7940125,Campaña de comparación
+Conducidas,Reductor,25 V,,RLL,por par,2,14928,-5.7378500,-48.3455787,-0.5429684,-8.5397652,-14.0949710,Registro diagnóstico con limitación de corriente
+Conducidas,Reductor,15 V,,RCFMFD,por par,2,14928,0.5982135,7.1298940,4.5758875,0.9455619,1.5239025,Campaña de comparación
+Conducidas,Reductor,15 V,,RLL,por par,2,14928,-4.7332915,-42.0123612,1.1466510,-6.4763009,-4.3127825,Registro diagnóstico con limitación de corriente
+Radiadas,Elevador,,Bicónica,RCFMFD,común a tres,23,97773,0.2119070,2.4696729,5.3810350,0.3733100,0.8115000,Campaña de comparación
+Radiadas,Elevador,,Bicónica,RCFMFD,por par,32,136032,0.2276800,2.6559201,5.3951928,0.5454588,1.4172740,Campaña de comparación
+Radiadas,Elevador,,Bicónica,RLL,común a tres,23,97773,-0.5169600,-5.7780691,4.7241708,-0.1097260,-1.6990050,Campaña de comparación
+Radiadas,Elevador,,Bicónica,RLL,por par,23,97773,-0.5169600,-5.7780691,4.7241708,-0.1097260,-1.6990050,Campaña de comparación
+Radiadas,Elevador,,Log,RCFMFD,por par,5,100005,0.0522010,0.6027958,2.1419434,0.0060270,-0.0440910,Campaña de comparación
+Radiadas,Elevador,,Log,RLL,por par,4,80004,0.0510140,0.5890485,2.1546653,0.0841060,-7.4607980,Campaña de comparación
+Radiadas,Reductor,,Log,RCFMFD,por par,17,340017,0.0058820,0.0677420,2.1006470,0.0077370,2.4100450,Campaña de comparación
+Radiadas,Reductor,,Log,RCFMFD,común a tres,10,200010,0.0125695,0.1448165,2.1216451,0.0022170,4.1524430,Campaña de comparación
+Radiadas,Reductor,,Log,RLL,por par,13,260013,0.0110930,0.1277945,2.1084964,0.0178070,2.9574360,Campaña de comparación
+Radiadas,Reductor,,Log,RLL,común a tres,10,200010,0.0097425,0.1122276,2.1047999,0.0134160,7.1278535,Campaña de comparación
