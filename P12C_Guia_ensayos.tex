@@ -1,0 +1,85 @@
+\chapter{Guía de montaje y medición de emisiones del PEBB}
+\label{Cap:guia_camara}
+\begingroup
+\setstretch{1.16}
+\setlength{\parskip}{.38\baselineskip plus 1pt}
+
+La guía describe el montaje y la configuración del receptor de interferencias electromagnéticas R\&S ESR-7 para ensayar un bloque modular de electrónica de potencia (PEBB). Antes de elegir la línea límite, identifique la edición de CISPR~11, el grupo, la clase, el puerto y la distancia aplicables \cite{CISPR11,GuiaOperacionEMI,ESRManual}.
+
+\section{Preparar el punto de operación y el montaje conducido}
+\textbf{Antes de entrar a la cámara.} Identifique sesión, instrumentos, fuentes, programa, ciclo útil y carga. Compruebe en banco las tensiones de entrada y salida y el límite de corriente. La campaña utilizó 25~V, 20~\% nominal y 50~$\Omega$, con referencias de salida de 5~V en reductor y 32~V en elevador. Registre los valores efectivos con cada modulación y si la fuente limita la corriente.
+
+\textbf{Qué se conecta a la ENV216.} Con el montaje desenergizado, verifique con el responsable del laboratorio la tierra de protección trasera de la ENV216 y su unión al plano de referencia antes de aplicar tensión de red \cite{ENV216Manual}. Conecte la red del laboratorio a la entrada de la ENV216 y la entrada AC de la fuente ensayada a su toma para el equipo bajo ensayo. Lleve la salida de radiofrecuencia al ESR-7 por el coaxial de 50~$\Omega$. La fuente principal entrega 25~V al convertidor y las auxiliares, 15~V a los accionadores. Mantenga ambas en servicio y pase por la ENV216 sólo la alimentación de red que desea observar.
+
+\begin{center}
+\includegraphics[width=.84\linewidth,height=.17\textheight,keepaspectratio]{figuras/medicion_conducida.pdf}
+\end{center}
+\textbf{Dos lecturas por alimentación.} Mida primero un conductor y después el otro (L1 y N). Conserve la posición del equipo y el recorrido de todos los cables cuando cambie de modulación. Fotografíe la disposición y registre distancias al plano de referencia y a los elementos próximos según el procedimiento del sitio \cite{CISPR1621}.
+
+\clearpage
+\section{Preparar el montaje radiado y recorrer las posiciones}
+\textbf{Disposición física.} Coloque el PEBB y la carga sobre la tornamesa. Marque la cara que define $0^\circ$ y fotografíe la ubicación de las fuentes y los cables. Conecte la antena al ESR-7 por el coaxial y el paso de cámara identificados. Cierre la cámara antes del barrido.
+
+\begin{center}
+\begin{minipage}[c]{.23\linewidth}\centering
+\includegraphics[width=\linewidth,height=.17\textheight,keepaspectratio]{figuras/foto_radiadas.jpg}
+\end{minipage}\hfill
+\begin{minipage}[c]{.72\linewidth}\centering
+\includegraphics[width=.99\linewidth]{figuras/geometria_camara.pdf}
+\end{minipage}\\[.3em]
+{\small Montaje de la campaña y vista lateral de las dos distancias de medida.}
+\end{center}
+
+\textbf{Distancia, giro y altura.} Ubique la antena en el mástil y mida la separación horizontal según los puntos de referencia del equipo y de la antena definidos para el ensayo. En esta campaña fue de 3~m. Mida la altura por separado desde el plano de suelo. Fije una banda, un modo y una modulación. Para una polarización, recorra los giros de $0^\circ$, $90^\circ$, $180^\circ$ y $270^\circ$ y, en cada giro, las alturas de 1, 2, 3 y 4~m. Repita con la otra polarización. Son 32 geometrías por serie. Estos ángulos discretos permiten comparar geometrías. Una evaluación de conformidad requiere buscar el máximo según el sitio y la distancia aplicables \cite{CISPR11,CISPR1623}.
+
+\textbf{Cambio de antena.} Use la bicónica 3104C para la banda analizada de 30 a 200~MHz y la log-periódica 3148B para 200 a 1000~MHz. Al cambiar de antena o de polarización, compruebe que el modelo y la polarización H/V identificados en la curva coincidan con los de la antena instalada. En elevador se ensayaron ambas bandas. En reductor se ensayó la log-periódica. El recorrido del reductor con bicónica queda disponible para ampliar la campaña.
+
+\textbf{Fondos para una nueva sesión.} Sin mover los cables, registre el sistema apagado, las fuentes encendidas con conmutación inhibida y el PEBB en operación. Cubra ambas polarizaciones de cada banda y los dos conductores de cada alimentación. En una frecuencia crítica repita los tres estados en la misma geometría.
+
+\clearpage
+\section{Configurar el receptor R\&S ESR-7}
+\textbf{1. Abrir el modo de medida.} Conserve la configuración anterior si se necesita. Desde \texttt{PRESET}, abra \texttt{MODE} y seleccione \emph{Receiver}. Si el equipo indica \texttt{UNCAL} o el procedimiento de la sala lo requiere, ejecute \emph{Self Alignment} en \texttt{SETUP}, \emph{Alignment}. Registre el estado de calibración de los instrumentos por separado.
+
+\textbf{2. Comprobar unidades y correcciones.} Revise \emph{Unit} en \texttt{AMPT SCALE} y habilite en \texttt{SETUP}, \emph{Transducer}, las curvas de la cadena instalada. En conducidas verifique dB$\mu$V. La curva histórica \emph{Perdidas Cables 150k 3G} ya contenía las pérdidas del cable y los 10~dB de la ENV216. En radiadas active factor de antena y pérdidas del coaxial, y verifique dB$\mu$V/m. La atenuación interna del receptor (\emph{RF Att}) se registra como un ajuste independiente.
+
+\textbf{3. Asignar el límite y el detector.} En \texttt{LINES}, seleccione la línea compatible y asígnela a la traza mediante \emph{Select traces to check}. La referencia de esta tesis fue CISPR~11, edición~6.2, grupo~1, clase~A, hasta 20~kVA. En conducidas asigne los límites de cuasipico (QP) y promedio (AV) a sus trazas o haga dos pasadas. En radiadas use el límite QP correspondiente a la distancia. Como comprobación, a 2,69~MHz corresponden 73~dB$\mu$V QP y 60~dB$\mu$V AV. A 712,12~MHz corresponden 57~dB$\mu$V/m QP a 3~m.
+
+\textbf{4. Programar la secuencia.} En \texttt{MEAS} o \texttt{MEAS CONFIG}, abra \emph{Test Automation}. En \emph{Overview} active \emph{Scan}, \emph{Peak Search} y \emph{Final Measurement}, desactive \emph{Fixed Frequency} y elija \emph{Scan Table}. En esa tabla configure inicio, fin, paso, RBW (ancho de banda de resolución) y tiempo por punto. En \emph{Peak Search} seleccione traza y límite. Anote el margen y el criterio de selección. El margen junto con los demás criterios determina qué frecuencias pasan a evaluación final. En \emph{Trace/Final Meas} elija \emph{Max Peak} para explorar y QP o AV para la lectura final.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{.30\linewidth}XX@{}}
+\toprule
+Ajustes de la campaña & Conducidas & Radiadas\\
+\midrule
+Frecuencias analizadas & 0,15--30~MHz & 30--200 o 200--1000~MHz\\
+RBW / paso nominal & 9 / 4~kHz & 120 / 40~kHz\\
+Exploración PK & 1~ms por punto & 100~$\mu$s por punto\\
+Traza de exploración & Retención de máximos & Escritura directa en bicónica y retención en log-periódica\\
+Detector final / tiempo & QP o AV / 5~s & QP / 5~s\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\textbf{5. Verificar el conductor.} En \emph{LISN Settings}, seleccione ENV216 para conducidas y el mismo conductor en \emph{Scan} y \emph{Final Test}. Confirme la selección en el equipo. Para radiadas seleccione \emph{LISN Type: OFF}. En ambos ensayos compruebe el nombre del transductor en la primera exportación.
+
+\clearpage
+\section{Ejecutar, guardar y comprobar una adquisición}
+\textbf{Exploración y medición final.} Ejecute \texttt{RUN SINGLE}. La exploración PK identifica frecuencias candidatas y la medición final vuelve a ellas con el detector elegido. Para modulaciones pseudoaleatorias, pruebe tiempos de observación crecientes y retención de máximos. Compruebe la estabilidad en las frecuencias de interés y registre la duración y los barridos efectivamente realizados. A 10~kHz, 100~$\mu$s equivalen a un solo período. Si un QP final supera al PK de exploración, repita ambos a la misma frecuencia, con el mismo montaje y una observación PK más larga. Conserve los dos registros y el fondo.
+
+\textbf{Qué guardar antes de mover el equipo.} Use un identificador común para los archivos de la siguiente tabla. Si la lista final queda vacía, exporte igualmente la traza PK completa y registre el resultado de la búsqueda.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{.22\linewidth}p{.36\linewidth}X@{}}
+\toprule
+Producto & Ruta del ESR-7 & Qué comprobar al abrirlo\\
+\midrule
+Traza PK completa & \texttt{TRACE} $\to$ \emph{More} $\to$ \emph{ASCII Trace Export} & Pares frecuencia--nivel, unidad, detector y banda efectivamente cubierta.\\
+Lista final & \emph{Final Peak List} $\to$ \emph{Peak List Export} & Detector QP o AV, frecuencia, nivel, tiempo final y número de lecturas.\\
+Captura de pantalla & \texttt{SAVE/RCL} $\to$ \emph{ScreenShot} & Traza y línea límite visibles e identificación del ensayo en la bitácora.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Ejemplo de identificación.} \path{S01_RAD_ELEV_RCFMFD_LOG_V_090_2m_R01} identifica la sesión 01, elevador, RCFMFD, antena log-periódica, polarización vertical, giro de $90^\circ$, altura de 2~m y primera repetición. En conducidas puede usarse \path{S01_COND_ELEV_RCFMFD_25V_N_R01}. Agregue los sufijos \path{_PK.dat}, \path{_FINAL.dat} o \path{_pantalla.png}. Anote los ajustes de búsqueda, las correcciones activas, la alimentación y el estado de la fuente.
+
+\textbf{Cierre y comparación.} Marque cada posición como pendiente, recorrida con PK y lista final con lecturas, recorrida con PK y lista vacía, o recorrida sin exportación. Si solo existe PK, indique por separado si se ejecutó la lectura final. Un registro ausente no aporta un nivel medido. Al cambiar de modulación conserve el punto de operación y repita en la misma sesión. Compare igual frecuencia, detector y conductor o geometría. Para cada lectura final calcule el exceso firmado $X=L_{\rm final}-L_{\rm límite}$. Un valor positivo supera la referencia. Las plantillas de \path{guia/} permiten documentar estos pasos antes de ocupar la cámara.
+\endgroup

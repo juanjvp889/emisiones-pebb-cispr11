@@ -1,0 +1,66 @@
+\documentclass[11pt,openany,letterpaper]{report}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\appendixname}{Apéndice}
+\usepackage{lmodern,graphicx,tabularx,booktabs,setspace,xcolor}
+\usepackage[margin=2.35cm,top=2.25cm,bottom=2.45cm]{geometry}
+\usepackage{fancyhdr}
+\makeatletter
+\renewcommand{\@makechapterhead}[1]{{\parindent\z@\raggedright
+{\sffamily\bfseries\small\color{teal} APÉNDICE \thechapter\par}\vspace{6pt}
+{\normalfont\sffamily\bfseries\LARGE #1\par}\vspace{12pt}}}
+\renewcommand{\@makeschapterhead}[1]{{\parindent\z@\raggedright
+{\normalfont\sffamily\bfseries\LARGE #1\par}\vspace{12pt}}}
+\makeatother
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=black,citecolor=black]{hyperref}
+\hypersetup{pdftitle={Guía de montaje y medición de emisiones del PEBB},pdfauthor={Juan José Vásquez Polania}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Universidad de los Andes}\rhead{\small Ensayos de emisiones del PEBB}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\begin{document}
+\appendix
+\setcounter{chapter}{2}
+\input{P12C_Guia_ensayos}
+\renewcommand{\bibname}{Fuentes de consulta}
+\begin{thebibliography}{9}
+\bibitem{CISPR11}
+International Electrotechnical Commission,
+\textit{CISPR 11:2015+AMD1:2016+AMD2:2019 CSV.
+Industrial, Scientific and Medical Equipment --
+Radio-Frequency Disturbance Characteristics -- Limits and Methods of Measurement},
+ed.~6.2, 2019.
+\url{https://webstore.iec.ch/en/publication/64542}.
+
+\bibitem{GuiaOperacionEMI}
+Universidad de los Andes, Departamento de Ingeniería Eléctrica y Electrónica,
+\textit{Medición de las emisiones conducidas de equipos electrónicos} y
+\textit{Medición de las emisiones radiadas de equipos electrónicos}, guías de montaje y operación del receptor, s.~f.
+
+\bibitem{ESRManual}
+Rohde \& Schwarz, \textit{R\&S ESR EMI Test Receiver. User Manual}, documento 1175.7068.02, versión~13, apartado de automatización en modo receptor.
+\url{https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_common_library/dl_manuals/dl_user_manual/ESR_UserManual_en_13.pdf}.
+
+\bibitem{ENV216Manual}
+Rohde \& Schwarz,
+\textit{R\&S ENV216 Two-Line V-Network},
+manual de usuario, doc.~5201.6693.14, versión~06, 2023.
+\url{https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/user_manual/5201_6693_01/ENV216_UserManual_en_06.pdf}.
+
+\bibitem{CISPR1621}
+IEC,
+\textit{CISPR 16-2-1:2014+AMD1:2017 CSV, Conducted disturbance measurements},
+2017.
+\url{https://webstore.iec.ch/en/publication/60987}.
+
+\bibitem{CISPR1623}
+IEC,
+\textit{CISPR 16-2-3:2016+AMD1:2019 CSV, Radiated disturbance measurements},
+2019.
+\url{https://webstore.iec.ch/en/publication/65357}.
+
+\end{thebibliography}
+\end{document}
